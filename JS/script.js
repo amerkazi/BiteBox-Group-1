@@ -16,22 +16,25 @@ if(exploreMenu === true ){
         "1. Pizza \n 2. Burger \n 3. Veg \n 4.Non-Veg"
     )
 
-    if (menu === "1"){
-            alert("Types of Pizza. \n 1.Farmhouse - 300 \n 2.Paneer Pizza - 250");
-    }
-    else if(menu === "2"){
-        alert("Types of Burger \n 1.Chiken Burger - 150 \n 2.Veg burger - 120");
-    }
-    else if(menu === "3"){
-        alert("Types of Veg food. \n 1.Paneer curry - 300 \n 2.Mix Veg - 250");
-    }
+    switch(menu){
+        case "1": 
+            alert("1.Paneer Pizza - 450 \n2.Farmhouse pizza - 220 \n3.Margerita Pizza")
+            break;
+        
+        case "2":
+            alert("1.Mexican Burger \n2.Allo Tiki ")
+            break;
 
-    else if(menu === "4"){
-        alert("Types of Non-Veg. \n 1.Biriyani - 300 \n 2.Chicken Mandi - 1250");
-    }
-    else{
-        alert("Please choose right menu");
-    }
+        case "3":
+            alert("1.Veg biriyani - 200 \n2.Masala Paneer-300")
+            break;
+            
+        case "4":
+            alert("1.biriyani - 200 \n2.Masala Chicken Handi-300")
+            break;
+        default:
+            alert("Please Choose the right menu")
+    } 
 }
 else {
     alert("No problem! You can explore the menu anytime.");
