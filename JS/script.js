@@ -35,6 +35,17 @@ if(exploreMenu === true ){
         default:
             alert("Please Choose the right menu")
     } 
+
+    for(let i = 1 ; i <= 3; i++){
+
+        let dish = prompt('Enter Food Item');
+        let quantity = prompt("Enter Quantity");
+
+        console.log("Food Item - " + dish + "Quantity" + quantity );
+    }
+
+
+
 }
 else {
     alert("No problem! You can explore the menu anytime.");
